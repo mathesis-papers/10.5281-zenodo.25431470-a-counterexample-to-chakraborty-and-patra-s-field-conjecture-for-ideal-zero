@@ -5,13 +5,15 @@
 We refute Chakraborty and Patra’s Conjecture 4.2 (arXiv:2608.14618v1, §4.1, p. 9) by counting pairs of ideals in an eight-element local ring with square-zero maximal ideal. Exactly 27 of the 36 pairs have zero product, giving the field probability 3/4. Agreement for infinitely many tuple lengths characterizes fields. In fact the probabilities recover the multiset of local counting polynomials and ideal counts, proving Conjecture 4.11 of the same paper (§4.3, p. 13). Two local rings with identical ideal lattices have different probabilities at every length k ≥ 2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25431471](https://doi.org/10.5281/zenodo.25431471)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25431470](https://doi.org/10.5281/zenodo.25431470)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [chakraborty-patra-2026-ideal-zero-product-conjecture-4-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chakraborty-patra-2026-ideal-zero-product-conjecture-4-2?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/chakraborty-patra-2026-ideal-zero-product-conjecture-4-2?version=1
+Haobo Ma, Wenlin Zhang (2026). A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products. Mathesis, version 1. https://doi.org/10.5281/zenodo.25431471
 
 ## Statement progress
 

@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s1",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "Two finite products of such local rings have equal \\(\\zeta_k\\) for\ninfinitely many integers \\(k\\ge2\\) if and only if their multisets of\npairs \\((n_A,P_A)\\), one per factor, agree.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s2",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "For a finite commutative ring with identity, equality\n\\(\\zeta_k=1-2^{-k}\\) for infinitely many \\(k\\ge2\\) is equivalent to being\na field. For finite principal ideal rings expressed as products of finite\nchain rings, agreement at infinitely many \\(k\\) is equivalent to equality\nof the multisets of component Loewy lengths.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s3",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "A finite commutative ring with identity agrees with a chain ring of\nlength \\(h\\) for infinitely many \\(k\\ge2\\) exactly when it is itself a\nchain ring of length \\(h\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s4",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "For a local ring as in (1), put \\(n=n_A\\). Then\n\\[\n 1-(1-1/n)^k\\le\\zeta_k(A)\\le 1-\\frac{1+k(n-2)}{n^k}.\n\\]\nEquality on the left characterizes fields and equality on the right\ncharacterizes \\(M_A^2=0\\). For any finite commutative ring with identity,\nthe number of completions of a fixed ordered prefix of length \\(k-1\\)\nto a zero-product tuple equals the number of ideals contained in the\nannihilator of the prefix product.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s5",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "For a nonzero finite commutative ring with identity the series\n\\(\\sum_{k\\ge2}\\zeta_k z^k\\) is rational. Among its local factors\nlet \\(n\\) be the smallest ideal count, and \\(d\\) the largest degree of\n\\(P_A\\) at that count. Then \\(1-\\zeta_k\\sim C k^d n^{-k}\\), where\n\\(C\\) sums the leading coefficients at that count and degree.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:1:s6",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "caef4e441c62bd543a08029ec218c9421c764735",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/caef4e441c62bd543a08029ec218c9421c764735/D5/S0/Certificates/Algebra/ChakrabortyPatraIdealZeroProductRefutation.lean"
+      },
+      "lineage": "collected:chakraborty-patra-2026-ideal-zero-product-conjecture-4-2:s6",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\I": "\\mathcal I"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "scope": "in_scope",
+      "statement": "If \\(\\alpha,\\beta\\) have degrees two and four over \\(\\F_2\\), respectively,\nthen the rings \\(B_\\alpha,B_\\beta\\) have identical ideal lattices and\n\\[\n \\zeta_k(B_\\alpha)-\\zeta_k(B_\\beta)=5\\binom{k}{2}/72^k\\qquad(k\\ge2).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A counterexample to Chakraborty and Patra’s field conjecture for ideal zero products",
+      "toolchain": null,
+      "version": 1,
+      "work": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2"
+    }
+  ]
+}
